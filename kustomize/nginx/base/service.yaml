@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-kustomize
+  labels:
+    app.kubernetes.io/name: nginx-kustomize
+spec:
+  selector:
+    app.kubernetes.io/name: nginx-kustomize
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
