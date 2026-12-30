@@ -5,4 +5,4 @@ resources:
   - ../../base
 replicas:
   - name: nginx-kustomize
-    count: 3
+    count: 2
